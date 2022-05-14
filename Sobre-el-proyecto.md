@@ -16,3 +16,11 @@ Desinformación y falta de un medio que centralice las organizaciones/fundacione
 ## Solución: ✅ 
 
 Creación de un sitio web que exponga los santuarios de vida marina, organizaciones que se encargan de proteger especies que habitan en estos eventos y que permitan la interacción de la sociedad para apoyar a la causa.
+
+Tecnologías:
+
+Vue 💚 
+Azure 🟦 
+JS 🟡 
+HTML 🟠 
+CSS 💠 
