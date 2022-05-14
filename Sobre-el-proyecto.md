@@ -1,4 +1,4 @@
-# Team - Los escualos
+# Team - Los escualos 🐠 🐟 
 
 Colaboradores:
 * Rodrigo Isaac Avedaño
