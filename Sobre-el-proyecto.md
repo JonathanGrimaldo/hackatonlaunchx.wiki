@@ -3,6 +3,7 @@
 Colaboradores:
 * Rodrigo Isaac Avedaño
 * Marco Antonio Cárcamo Orozco
+* Andrea Verónica Curiel
 * Miguel Trujillo López
 * Jonathan Grimaldo Rodriguez
 
